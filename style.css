@@ -1,0 +1,30 @@
+:root{--bg:#EEF1F6;--ink:#243040;--soft:#55627A;--accent:#2F6B6C;--sand:#EADFD2;--line:#CBD3DF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.brand{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;line-height:1.25}
+h1{font-size:clamp(2rem,6vw,3.1rem);margin:1rem 0 .5rem}
+h2{font-size:1.5rem;margin:2.25rem 0 .5rem}
+h3{font-size:1.2rem;margin:.25rem 0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header,main,footer{max-width:40rem;margin:0 auto;padding:1.25rem}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem}
+.brand{font-size:1.35rem;text-decoration:none;color:var(--ink)}
+nav a{margin-left:1.25rem}
+.soft,.meta{color:var(--soft)}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:.5rem;padding:.75rem 1.4rem;font:inherit;text-decoration:none;cursor:pointer}
+.breath{display:flex;flex-direction:column;align-items:center;margin:1.5rem 0}
+#orb{width:10rem;height:10rem;margin:3rem 0;border-radius:50%;background:var(--sand);border:3px solid var(--accent);transform:scale(.6);transition:transform 4s ease-in-out}
+#cue{font-family:Georgia,serif;font-size:1.4rem;margin:0 0 1rem;min-height:2rem}
+.paths a{display:block;border-left:4px solid var(--accent);padding:.5rem 1rem;margin:1rem 0;color:var(--ink);text-decoration:none}
+.paths a:hover{background:var(--sand)}
+.paths span{display:block;color:var(--soft)}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:1rem 0}
+legend{font-family:Georgia,serif;font-size:1.2rem;font-weight:600;padding:0 .5rem 0 0}
+label{display:block;padding:.35rem 0;cursor:pointer}
+input[type=radio]{accent-color:var(--accent);margin-right:.6rem}
+#result{margin-top:1rem}
+.note{background:var(--sand);padding:1rem;border-radius:.5rem;font-size:.95rem}
+ul{padding-left:1.2rem}li{margin:.6rem 0}
+.post{border-top:1px solid var(--line);padding:1rem 0}
+@media (prefers-reduced-motion:reduce){#orb{transition:none}}
